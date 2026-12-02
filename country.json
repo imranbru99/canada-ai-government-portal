@@ -1,0 +1,1626 @@
+{
+  "name": "Canada",
+  "slug": "canada",
+  "iso2": "CA",
+  "accent": "#FF0000",
+  "capital": "Ottawa",
+  "officialName": "Canada",
+  "tagline": "Ottawa files of Mark Carney's ministry, from the SIN and the CRA to jobs and families",
+  "population": "~41 million (2025 estimate)",
+  "departmentsOnline": 27,
+  "languages": [
+    "English",
+    "French"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "There is no federal department of education; provinces run schools",
+    "A minister of artificial intelligence and a separate northern and Arctic affairs minister exist",
+    "Ten provinces and three territories are the map"
+  ],
+  "priorityServices": [
+    "minister-of-health",
+    "minister-of-jobs-and-families",
+    "minister-of-finance-and-national-revenue",
+    "minister-of-foreign-affairs",
+    "minister-of-industry",
+    "minister-of-public-safety"
+  ],
+  "nationalFocus": "Carney's Ottawa ministry: the SIN, the CRA, provincial health cards, and jobs and families in place of a federal education department.",
+  "geo": {
+    "levels": [
+      "Province or territory",
+      "Census division",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Ontario",
+        "districts": [
+          {
+            "name": "Toronto",
+            "areas": [
+              "Toronto",
+              "Ottawa"
+            ]
+          },
+          {
+            "name": "Ottawa",
+            "areas": [
+              "Ottawa",
+              "Toronto"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Quebec",
+        "districts": [
+          {
+            "name": "Montreal",
+            "areas": [
+              "Montreal",
+              "Quebec City"
+            ]
+          },
+          {
+            "name": "Quebec City",
+            "areas": [
+              "Quebec City",
+              "Montreal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "British Columbia",
+        "districts": [
+          {
+            "name": "Vancouver",
+            "areas": [
+              "Vancouver",
+              "Victoria"
+            ]
+          },
+          {
+            "name": "Victoria",
+            "areas": [
+              "Victoria",
+              "Vancouver"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alberta",
+        "districts": [
+          {
+            "name": "Calgary",
+            "areas": [
+              "Calgary",
+              "Edmonton"
+            ]
+          },
+          {
+            "name": "Edmonton",
+            "areas": [
+              "Edmonton",
+              "Calgary"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manitoba",
+        "districts": [
+          {
+            "name": "Winnipeg",
+            "areas": [
+              "Winnipeg",
+              "Brandon"
+            ]
+          },
+          {
+            "name": "Brandon",
+            "areas": [
+              "Brandon",
+              "Winnipeg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saskatchewan",
+        "districts": [
+          {
+            "name": "Saskatoon",
+            "areas": [
+              "Saskatoon",
+              "Regina"
+            ]
+          },
+          {
+            "name": "Regina",
+            "areas": [
+              "Regina",
+              "Saskatoon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nova Scotia",
+        "districts": [
+          {
+            "name": "Halifax",
+            "areas": [
+              "Halifax",
+              "Sydney"
+            ]
+          },
+          {
+            "name": "Sydney",
+            "areas": [
+              "Sydney",
+              "Halifax"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "New Brunswick",
+        "districts": [
+          {
+            "name": "Moncton",
+            "areas": [
+              "Moncton",
+              "Saint John"
+            ]
+          },
+          {
+            "name": "Saint John",
+            "areas": [
+              "Saint John",
+              "Moncton"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Newfoundland and Labrador",
+        "districts": [
+          {
+            "name": "St. John's",
+            "areas": [
+              "St. John's",
+              "Corner Brook"
+            ]
+          },
+          {
+            "name": "Corner Brook",
+            "areas": [
+              "Corner Brook",
+              "St. John's"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prince Edward Island",
+        "districts": [
+          {
+            "name": "Charlottetown",
+            "areas": [
+              "Charlottetown",
+              "Summerside"
+            ]
+          },
+          {
+            "name": "Summerside",
+            "areas": [
+              "Summerside",
+              "Charlottetown"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Yukon",
+        "districts": [
+          {
+            "name": "Whitehorse",
+            "areas": [
+              "Whitehorse",
+              "Dawson"
+            ]
+          },
+          {
+            "name": "Dawson",
+            "areas": [
+              "Dawson",
+              "Whitehorse"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northwest Territories",
+        "districts": [
+          {
+            "name": "Yellowknife",
+            "areas": [
+              "Yellowknife",
+              "Inuvik"
+            ]
+          },
+          {
+            "name": "Inuvik",
+            "areas": [
+              "Inuvik",
+              "Yellowknife"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nunavut",
+        "districts": [
+          {
+            "name": "Iqaluit",
+            "areas": [
+              "Iqaluit",
+              "Rankin Inlet"
+            ]
+          },
+          {
+            "name": "Rankin Inlet",
+            "areas": [
+              "Rankin Inlet",
+              "Iqaluit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary monarchy and Commonwealth realm. The King is head of state, represented by a governor general. The prime minister leads the cabinet, which needs the House of Commons. Provinces run schools and health insurance.",
+  "executive": "Verified 2 December 2026: King Charles III; Governor General Louise Arbour; Prime Minister Mark Carney, leading the 30th Canadian Ministry since 14 March 2025. Marjorie Michel holds health. Patty Hajdu holds jobs and families, which is where federal student loans sit because there is no federal education department.",
+  "repoDescription": "Canada portal for Mark Carney's Ottawa ministry: the SIN, the CRA, and jobs and families where federal student aid sits. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/30th_Canadian_Ministry",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "minister-of-health",
+      "name": "Minister of Health",
+      "description": "Marjorie Michel is Minister of Health in Mark Carney's ministry. Medicare is provincial: this federal minister handles the Canada Health Act, Health Canada, and public health, not a single national health card.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Health Canada product report",
+          "description": "Health Canada product report is filed with Minister of Health. Marjorie Michel is Minister of Health in Mark Carney's ministry. Medicare is provincial: this federal minister handles the Canada Health Act, Health Canada, and public health, not a single national health card."
+        },
+        {
+          "name": "Canada Health Act query",
+          "description": "Canada Health Act query is filed with Minister of Health. Marjorie Michel is Minister of Health in Mark Carney's ministry. Medicare is provincial: this federal minister handles the Canada Health Act, Health Canada, and public health, not a single national health card."
+        },
+        {
+          "name": "Public health notice",
+          "description": "Public health notice is filed with Minister of Health. Marjorie Michel is Minister of Health in Mark Carney's ministry. Medicare is provincial: this federal minister handles the Canada Health Act, Health Canada, and public health, not a single national health card."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Health Canada product report file, so Minister of Health sends the applicant back.",
+        "Canada Health Act query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public health notice was issued without the stamp Minister of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Health will not open a Health Canada product report file from a phone photo alone.",
+        "Keep the stamped receipt for Canada Health Act query with the Social Insurance Number until Minister of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health Canada product report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Health Canada product report",
+              "body": "Marjorie Michel is Minister of Health in Mark Carney's ministry. Medicare is provincial: this federal minister handles the Canada Health Act, Health Canada, and public health, not a single national health card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Health Canada product report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Health Canada product report receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "minister-of-jobs-and-families",
+      "name": "Minister of Jobs and Families",
+      "description": "Patty Hajdu is Minister of Jobs and Families. Canada has no federal department of education. Provinces run schools. Canada Student Loans and skills programmes live with this minister.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Canada Student Loan file",
+          "description": "Canada Student Loan file is filed with Minister of Jobs and Families. Patty Hajdu is Minister of Jobs and Families. Canada has no federal department of education. Provinces run schools. Canada Student Loans and skills programmes live with this minister."
+        },
+        {
+          "name": "Employment Insurance claim",
+          "description": "Employment Insurance claim is filed with Minister of Jobs and Families. Patty Hajdu is Minister of Jobs and Families. Canada has no federal department of education. Provinces run schools. Canada Student Loans and skills programmes live with this minister."
+        },
+        {
+          "name": "Skills training referral",
+          "description": "Skills training referral is filed with Minister of Jobs and Families. Patty Hajdu is Minister of Jobs and Families. Canada has no federal department of education. Provinces run schools. Canada Student Loans and skills programmes live with this minister."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Canada Student Loan file file, so Minister of Jobs and Families sends the applicant back.",
+        "Employment Insurance claim slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Skills training referral was issued without the stamp Minister of Jobs and Families requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Jobs and Families will not open a Canada Student Loan file file from a phone photo alone.",
+        "Keep the stamped receipt for Employment Insurance claim with the Social Insurance Number until Minister of Jobs and Families marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Canada Student Loan file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Canada Student Loan file",
+              "body": "Patty Hajdu is Minister of Jobs and Families. Canada has no federal department of education. Provinces run schools. Canada Student Loans and skills programmes live with this minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Canada Student Loan file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Canada Student Loan file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "minister-of-finance-and-national-revenue",
+      "name": "Minister of Finance and National Revenue",
+      "description": "Minister of Finance and National Revenue is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "CRA tax return",
+          "description": "CRA tax return is filed with Minister of Finance and National Revenue. Minister of Finance and National Revenue is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "GST/HST account",
+          "description": "GST/HST account is filed with Minister of Finance and National Revenue. Minister of Finance and National Revenue is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Customs assessment",
+          "description": "Customs assessment is filed with Minister of Finance and National Revenue. Minister of Finance and National Revenue is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the CRA tax return file, so Minister of Finance and National Revenue sends the applicant back.",
+        "GST/HST account slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs assessment was issued without the stamp Minister of Finance and National Revenue requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Finance and National Revenue will not open a CRA tax return file from a phone photo alone.",
+        "Keep the stamped receipt for GST/HST account with the Social Insurance Number until Minister of Finance and National Revenue marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CRA tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CRA tax return",
+              "body": "Minister of Finance and National Revenue is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the CRA tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CRA tax return receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-foreign-affairs",
+      "name": "Minister of Foreign Affairs",
+      "description": "Minister of Foreign Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Minister of Foreign Affairs. Minister of Foreign Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Minister of Foreign Affairs. Minister of Foreign Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Travel advisory note",
+          "description": "Travel advisory note is filed with Minister of Foreign Affairs. Minister of Foreign Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Consular registration file, so Minister of Foreign Affairs sends the applicant back.",
+        "Passport application slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Travel advisory note was issued without the stamp Minister of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the Social Insurance Number until Minister of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Minister of Foreign Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-industry",
+      "name": "Minister of Industry",
+      "description": "Minister of Industry is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Corporation filing pointer",
+          "description": "Corporation filing pointer is filed with Minister of Industry. Minister of Industry is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Competition complaint",
+          "description": "Competition complaint is filed with Minister of Industry. Minister of Industry is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Industry programme query",
+          "description": "Industry programme query is filed with Minister of Industry. Minister of Industry is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Corporation filing pointer file, so Minister of Industry sends the applicant back.",
+        "Competition complaint slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Industry programme query was issued without the stamp Minister of Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Industry will not open a Corporation filing pointer file from a phone photo alone.",
+        "Keep the stamped receipt for Competition complaint with the Social Insurance Number until Minister of Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Corporation filing pointer",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Corporation filing pointer",
+              "body": "Minister of Industry is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Corporation filing pointer form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Corporation filing pointer receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-public-safety",
+      "name": "Minister of Public Safety",
+      "description": "Minister of Public Safety is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "RCMP record check",
+          "description": "RCMP record check is filed with Minister of Public Safety. Minister of Public Safety is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "CBSA crossing note",
+          "description": "CBSA crossing note is filed with Minister of Public Safety. Minister of Public Safety is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Public safety report",
+          "description": "Public safety report is filed with Minister of Public Safety. Minister of Public Safety is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the RCMP record check file, so Minister of Public Safety sends the applicant back.",
+        "CBSA crossing note slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public safety report was issued without the stamp Minister of Public Safety requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Public Safety will not open a RCMP record check file from a phone photo alone.",
+        "Keep the stamped receipt for CBSA crossing note with the Social Insurance Number until Minister of Public Safety marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File RCMP record check",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for RCMP record check",
+              "body": "Minister of Public Safety is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the RCMP record check form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the RCMP record check receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-women-and-gender-equality",
+      "name": "Minister of Women and Gender Equality",
+      "description": "Minister of Women and Gender Equality is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Gender-equality programme",
+          "description": "Gender-equality programme is filed with Minister of Women and Gender Equality. Minister of Women and Gender Equality is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Funding application",
+          "description": "Funding application is filed with Minister of Women and Gender Equality. Minister of Women and Gender Equality is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Complaint referral",
+          "description": "Complaint referral is filed with Minister of Women and Gender Equality. Minister of Women and Gender Equality is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Gender-equality programme file, so Minister of Women and Gender Equality sends the applicant back.",
+        "Funding application slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Complaint referral was issued without the stamp Minister of Women and Gender Equality requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Women and Gender Equality will not open a Gender-equality programme file from a phone photo alone.",
+        "Keep the stamped receipt for Funding application with the Social Insurance Number until Minister of Women and Gender Equality marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Gender-equality programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Gender-equality programme",
+              "body": "Minister of Women and Gender Equality is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Gender-equality programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Gender-equality programme receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-transport",
+      "name": "Minister of Transport",
+      "description": "Minister of Transport is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Train",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Transport Canada licence",
+          "description": "Transport Canada licence is filed with Minister of Transport. Minister of Transport is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Rail complaint",
+          "description": "Rail complaint is filed with Minister of Transport. Minister of Transport is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Aviation medical pointer",
+          "description": "Aviation medical pointer is filed with Minister of Transport. Minister of Transport is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Transport Canada licence file, so Minister of Transport sends the applicant back.",
+        "Rail complaint slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Aviation medical pointer was issued without the stamp Minister of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Transport will not open a Transport Canada licence file from a phone photo alone.",
+        "Keep the stamped receipt for Rail complaint with the Social Insurance Number until Minister of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Transport Canada licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Transport Canada licence",
+              "body": "Minister of Transport is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Transport Canada licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Transport Canada licence receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-national-defence",
+      "name": "Minister of National Defence",
+      "description": "Minister of National Defence is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Service record",
+          "description": "Service record is filed with Minister of National Defence. Minister of National Defence is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Veterans Affairs pointer",
+          "description": "Veterans Affairs pointer is filed with Minister of National Defence. Minister of National Defence is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Minister of National Defence. Minister of National Defence is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Service record file, so Minister of National Defence sends the applicant back.",
+        "Veterans Affairs pointer slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Defence clearance was issued without the stamp Minister of National Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of National Defence will not open a Service record file from a phone photo alone.",
+        "Keep the stamped receipt for Veterans Affairs pointer with the Social Insurance Number until Minister of National Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Service record",
+              "body": "Minister of National Defence is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Service record receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-fisheries",
+      "name": "Minister of Fisheries",
+      "description": "Minister of Fisheries is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Fish",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is filed with Minister of Fisheries. Minister of Fisheries is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "DFO quota query",
+          "description": "DFO quota query is filed with Minister of Fisheries. Minister of Fisheries is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Harbour complaint",
+          "description": "Harbour complaint is filed with Minister of Fisheries. Minister of Fisheries is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Fishing licence file, so Minister of Fisheries sends the applicant back.",
+        "DFO quota query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Harbour complaint was issued without the stamp Minister of Fisheries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Fisheries will not open a Fishing licence file from a phone photo alone.",
+        "Keep the stamped receipt for DFO quota query with the Social Insurance Number until Minister of Fisheries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fishing licence",
+              "body": "Minister of Fisheries is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Fishing licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fishing licence receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-justice",
+      "name": "Minister of Justice",
+      "description": "Minister of Justice is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Criminal record check",
+          "description": "Criminal record check is filed with Minister of Justice. Minister of Justice is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Pardon application",
+          "description": "Pardon application is filed with Minister of Justice. Minister of Justice is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Legal aid pointer",
+          "description": "Legal aid pointer is filed with Minister of Justice. Minister of Justice is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Criminal record check file, so Minister of Justice sends the applicant back.",
+        "Pardon application slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Legal aid pointer was issued without the stamp Minister of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Justice will not open a Criminal record check file from a phone photo alone.",
+        "Keep the stamped receipt for Pardon application with the Social Insurance Number until Minister of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record check",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record check",
+              "body": "Minister of Justice is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Criminal record check form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record check receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "president-of-the-treasury-board",
+      "name": "President of the Treasury Board",
+      "description": "President of the Treasury Board is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Receipt",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Federal staffing file",
+          "description": "Federal staffing file is filed with President of the Treasury Board. President of the Treasury Board is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Access-to-information request",
+          "description": "Access-to-information request is filed with President of the Treasury Board. President of the Treasury Board is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Treasury Board submission",
+          "description": "Treasury Board submission is filed with President of the Treasury Board. President of the Treasury Board is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Federal staffing file file, so President of the Treasury Board sends the applicant back.",
+        "Access-to-information request slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Treasury Board submission was issued without the stamp President of the Treasury Board requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. President of the Treasury Board will not open a Federal staffing file file from a phone photo alone.",
+        "Keep the stamped receipt for Access-to-information request with the Social Insurance Number until President of the Treasury Board marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal staffing file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federal staffing file",
+              "body": "President of the Treasury Board is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Federal staffing file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federal staffing file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-crown-indigenous-relations",
+      "name": "Minister of Crown–Indigenous Relations",
+      "description": "Minister of Crown–Indigenous Relations is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Treaty file",
+          "description": "Treaty file is filed with Minister of Crown–Indigenous Relations. Minister of Crown–Indigenous Relations is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Specific claim query",
+          "description": "Specific claim query is filed with Minister of Crown–Indigenous Relations. Minister of Crown–Indigenous Relations is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Crown consultation note",
+          "description": "Crown consultation note is filed with Minister of Crown–Indigenous Relations. Minister of Crown–Indigenous Relations is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Treaty file file, so Minister of Crown–Indigenous Relations sends the applicant back.",
+        "Specific claim query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Crown consultation note was issued without the stamp Minister of Crown–Indigenous Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Crown–Indigenous Relations will not open a Treaty file file from a phone photo alone.",
+        "Keep the stamped receipt for Specific claim query with the Social Insurance Number until Minister of Crown–Indigenous Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Treaty file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Treaty file",
+              "body": "Minister of Crown–Indigenous Relations is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Treaty file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Treaty file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-northern-and-arctic-affairs",
+      "name": "Minister of Northern and Arctic Affairs",
+      "description": "Minister of Northern and Arctic Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Mountain",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Northern programme file",
+          "description": "Northern programme file is filed with Minister of Northern and Arctic Affairs. Minister of Northern and Arctic Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Arctic project query",
+          "description": "Arctic project query is filed with Minister of Northern and Arctic Affairs. Minister of Northern and Arctic Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Territory coordination note",
+          "description": "Territory coordination note is filed with Minister of Northern and Arctic Affairs. Minister of Northern and Arctic Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Northern programme file file, so Minister of Northern and Arctic Affairs sends the applicant back.",
+        "Arctic project query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Territory coordination note was issued without the stamp Minister of Northern and Arctic Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Northern and Arctic Affairs will not open a Northern programme file file from a phone photo alone.",
+        "Keep the stamped receipt for Arctic project query with the Social Insurance Number until Minister of Northern and Arctic Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Northern programme file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Northern programme file",
+              "body": "Minister of Northern and Arctic Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Northern programme file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Northern programme file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-environment-climate-change-and-nature",
+      "name": "Minister of Environment, Climate Change and Nature",
+      "description": "Minister of Environment, Climate Change and Nature is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Leaf",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Impact assessment file",
+          "description": "Impact assessment file is filed with Minister of Environment, Climate Change and Nature. Minister of Environment, Climate Change and Nature is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Species permit",
+          "description": "Species permit is filed with Minister of Environment, Climate Change and Nature. Minister of Environment, Climate Change and Nature is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Climate programme query",
+          "description": "Climate programme query is filed with Minister of Environment, Climate Change and Nature. Minister of Environment, Climate Change and Nature is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Impact assessment file file, so Minister of Environment, Climate Change and Nature sends the applicant back.",
+        "Species permit slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Climate programme query was issued without the stamp Minister of Environment, Climate Change and Nature requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Environment, Climate Change and Nature will not open a Impact assessment file file from a phone photo alone.",
+        "Keep the stamped receipt for Species permit with the Social Insurance Number until Minister of Environment, Climate Change and Nature marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Impact assessment file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Impact assessment file",
+              "body": "Minister of Environment, Climate Change and Nature is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Impact assessment file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Impact assessment file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-indigenous-services",
+      "name": "Minister of Indigenous Services",
+      "description": "Minister of Indigenous Services is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Status card query",
+          "description": "Status card query is filed with Minister of Indigenous Services. Minister of Indigenous Services is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Community infrastructure file",
+          "description": "Community infrastructure file is filed with Minister of Indigenous Services. Minister of Indigenous Services is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Non-insured health benefits",
+          "description": "Non-insured health benefits is filed with Minister of Indigenous Services. Minister of Indigenous Services is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Status card query file, so Minister of Indigenous Services sends the applicant back.",
+        "Community infrastructure file slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Non-insured health benefits was issued without the stamp Minister of Indigenous Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Indigenous Services will not open a Status card query file from a phone photo alone.",
+        "Keep the stamped receipt for Community infrastructure file with the Social Insurance Number until Minister of Indigenous Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Status card query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Status card query",
+              "body": "Minister of Indigenous Services is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Status card query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Status card query receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-energy-and-natural-resources",
+      "name": "Minister of Energy and Natural Resources",
+      "description": "Minister of Energy and Natural Resources is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Energy project file",
+          "description": "Energy project file is filed with Minister of Energy and Natural Resources. Minister of Energy and Natural Resources is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Natural resources permit",
+          "description": "Natural resources permit is filed with Minister of Energy and Natural Resources. Minister of Energy and Natural Resources is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Grid programme query",
+          "description": "Grid programme query is filed with Minister of Energy and Natural Resources. Minister of Energy and Natural Resources is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Energy project file file, so Minister of Energy and Natural Resources sends the applicant back.",
+        "Natural resources permit slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Grid programme query was issued without the stamp Minister of Energy and Natural Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Energy and Natural Resources will not open a Energy project file file from a phone photo alone.",
+        "Keep the stamped receipt for Natural resources permit with the Social Insurance Number until Minister of Energy and Natural Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Energy project file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Energy project file",
+              "body": "Minister of Energy and Natural Resources is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Energy project file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Energy project file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-government-transformation-public-services-and-procurement",
+      "name": "Minister of Government Transformation, Public Services and Procurement",
+      "description": "Minister of Government Transformation, Public Services and Procurement is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Procurement bid",
+          "description": "Procurement bid is filed with Minister of Government Transformation, Public Services and Procurement. Minister of Government Transformation, Public Services and Procurement is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Service Canada appointment",
+          "description": "Service Canada appointment is filed with Minister of Government Transformation, Public Services and Procurement. Minister of Government Transformation, Public Services and Procurement is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Federal building file",
+          "description": "Federal building file is filed with Minister of Government Transformation, Public Services and Procurement. Minister of Government Transformation, Public Services and Procurement is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Procurement bid file, so Minister of Government Transformation, Public Services and Procurement sends the applicant back.",
+        "Service Canada appointment slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Federal building file was issued without the stamp Minister of Government Transformation, Public Services and Procurement requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Government Transformation, Public Services and Procurement will not open a Procurement bid file from a phone photo alone.",
+        "Keep the stamped receipt for Service Canada appointment with the Social Insurance Number until Minister of Government Transformation, Public Services and Procurement marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Procurement bid",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Procurement bid",
+              "body": "Minister of Government Transformation, Public Services and Procurement is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Procurement bid form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Procurement bid receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-agriculture-and-agri-food",
+      "name": "Minister of Agriculture and Agri-Food",
+      "description": "Minister of Agriculture and Agri-Food is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Farm programme file",
+          "description": "Farm programme file is filed with Minister of Agriculture and Agri-Food. Minister of Agriculture and Agri-Food is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "CFIA certificate",
+          "description": "CFIA certificate is filed with Minister of Agriculture and Agri-Food. Minister of Agriculture and Agri-Food is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Agri-food export note",
+          "description": "Agri-food export note is filed with Minister of Agriculture and Agri-Food. Minister of Agriculture and Agri-Food is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Farm programme file file, so Minister of Agriculture and Agri-Food sends the applicant back.",
+        "CFIA certificate slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Agri-food export note was issued without the stamp Minister of Agriculture and Agri-Food requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Agriculture and Agri-Food will not open a Farm programme file file from a phone photo alone.",
+        "Keep the stamped receipt for CFIA certificate with the Social Insurance Number until Minister of Agriculture and Agri-Food marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm programme file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farm programme file",
+              "body": "Minister of Agriculture and Agri-Food is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Farm programme file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farm programme file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-veterans-affairs",
+      "name": "Minister of Veterans Affairs",
+      "description": "Minister of Veterans Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Disability award file",
+          "description": "Disability award file is filed with Minister of Veterans Affairs. Minister of Veterans Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Veterans card",
+          "description": "Veterans card is filed with Minister of Veterans Affairs. Minister of Veterans Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Rehabilitation programme",
+          "description": "Rehabilitation programme is filed with Minister of Veterans Affairs. Minister of Veterans Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Disability award file file, so Minister of Veterans Affairs sends the applicant back.",
+        "Veterans card slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rehabilitation programme was issued without the stamp Minister of Veterans Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Veterans Affairs will not open a Disability award file file from a phone photo alone.",
+        "Keep the stamped receipt for Veterans card with the Social Insurance Number until Minister of Veterans Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disability award file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disability award file",
+              "body": "Minister of Veterans Affairs is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Disability award file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disability award file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-immigration-refugees-and-citizenship",
+      "name": "Minister of Immigration, Refugees and Citizenship",
+      "description": "Minister of Immigration, Refugees and Citizenship is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Permanent resident card",
+          "description": "Permanent resident card is filed with Minister of Immigration, Refugees and Citizenship. Minister of Immigration, Refugees and Citizenship is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Citizenship application",
+          "description": "Citizenship application is filed with Minister of Immigration, Refugees and Citizenship. Minister of Immigration, Refugees and Citizenship is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Study permit status",
+          "description": "Study permit status is filed with Minister of Immigration, Refugees and Citizenship. Minister of Immigration, Refugees and Citizenship is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Permanent resident card file, so Minister of Immigration, Refugees and Citizenship sends the applicant back.",
+        "Citizenship application slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Study permit status was issued without the stamp Minister of Immigration, Refugees and Citizenship requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Immigration, Refugees and Citizenship will not open a Permanent resident card file from a phone photo alone.",
+        "Keep the stamped receipt for Citizenship application with the Social Insurance Number until Minister of Immigration, Refugees and Citizenship marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permanent resident card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permanent resident card",
+              "body": "Minister of Immigration, Refugees and Citizenship is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Permanent resident card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permanent resident card receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-emergency-management-and-community-resilience",
+      "name": "Minister of Emergency Management and Community Resilience",
+      "description": "Minister of Emergency Management and Community Resilience is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Disaster assistance file",
+          "description": "Disaster assistance file is filed with Minister of Emergency Management and Community Resilience. Minister of Emergency Management and Community Resilience is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Emergency alert query",
+          "description": "Emergency alert query is filed with Minister of Emergency Management and Community Resilience. Minister of Emergency Management and Community Resilience is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Community resilience grant",
+          "description": "Community resilience grant is filed with Minister of Emergency Management and Community Resilience. Minister of Emergency Management and Community Resilience is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Disaster assistance file file, so Minister of Emergency Management and Community Resilience sends the applicant back.",
+        "Emergency alert query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Community resilience grant was issued without the stamp Minister of Emergency Management and Community Resilience requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Emergency Management and Community Resilience will not open a Disaster assistance file file from a phone photo alone.",
+        "Keep the stamped receipt for Emergency alert query with the Social Insurance Number until Minister of Emergency Management and Community Resilience marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disaster assistance file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disaster assistance file",
+              "body": "Minister of Emergency Management and Community Resilience is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Disaster assistance file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disaster assistance file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-housing-and-infrastructure",
+      "name": "Minister of Housing and Infrastructure",
+      "description": "Minister of Housing and Infrastructure is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Home",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Housing programme file",
+          "description": "Housing programme file is filed with Minister of Housing and Infrastructure. Minister of Housing and Infrastructure is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Infrastructure project query",
+          "description": "Infrastructure project query is filed with Minister of Housing and Infrastructure. Minister of Housing and Infrastructure is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Building code note",
+          "description": "Building code note is filed with Minister of Housing and Infrastructure. Minister of Housing and Infrastructure is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Housing programme file file, so Minister of Housing and Infrastructure sends the applicant back.",
+        "Infrastructure project query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Building code note was issued without the stamp Minister of Housing and Infrastructure requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Housing and Infrastructure will not open a Housing programme file file from a phone photo alone.",
+        "Keep the stamped receipt for Infrastructure project query with the Social Insurance Number until Minister of Housing and Infrastructure marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing programme file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing programme file",
+              "body": "Minister of Housing and Infrastructure is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Housing programme file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing programme file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-international-trade",
+      "name": "Minister of International Trade",
+      "description": "Minister of International Trade is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Export permit",
+          "description": "Export permit is filed with Minister of International Trade. Minister of International Trade is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Trade remedy query",
+          "description": "Trade remedy query is filed with Minister of International Trade. Minister of International Trade is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Trade commissioner referral",
+          "description": "Trade commissioner referral is filed with Minister of International Trade. Minister of International Trade is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Export permit file, so Minister of International Trade sends the applicant back.",
+        "Trade remedy query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trade commissioner referral was issued without the stamp Minister of International Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of International Trade will not open a Export permit file from a phone photo alone.",
+        "Keep the stamped receipt for Trade remedy query with the Social Insurance Number until Minister of International Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Export permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Export permit",
+              "body": "Minister of International Trade is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Export permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Export permit receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-artificial-intelligence-and-digital-innovation",
+      "name": "Minister of Artificial Intelligence and Digital Innovation",
+      "description": "Minister of Artificial Intelligence and Digital Innovation is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "AI programme file",
+          "description": "AI programme file is filed with Minister of Artificial Intelligence and Digital Innovation. Minister of Artificial Intelligence and Digital Innovation is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Digital identity query",
+          "description": "Digital identity query is filed with Minister of Artificial Intelligence and Digital Innovation. Minister of Artificial Intelligence and Digital Innovation is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Innovation grant",
+          "description": "Innovation grant is filed with Minister of Artificial Intelligence and Digital Innovation. Minister of Artificial Intelligence and Digital Innovation is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the AI programme file file, so Minister of Artificial Intelligence and Digital Innovation sends the applicant back.",
+        "Digital identity query slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Innovation grant was issued without the stamp Minister of Artificial Intelligence and Digital Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Artificial Intelligence and Digital Innovation will not open a AI programme file file from a phone photo alone.",
+        "Keep the stamped receipt for Digital identity query with the Social Insurance Number until Minister of Artificial Intelligence and Digital Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File AI programme file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for AI programme file",
+              "body": "Minister of Artificial Intelligence and Digital Innovation is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the AI programme file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the AI programme file receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-canadian-identity-and-culture-and-official-languages",
+      "name": "Minister of Canadian Identity and Culture and Official Languages",
+      "description": "Minister of Canadian Identity and Culture and Official Languages is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Official languages complaint",
+          "description": "Official languages complaint is filed with Minister of Canadian Identity and Culture and Official Languages. Minister of Canadian Identity and Culture and Official Languages is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Culture grant",
+          "description": "Culture grant is filed with Minister of Canadian Identity and Culture and Official Languages. Minister of Canadian Identity and Culture and Official Languages is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Canadian identity programme",
+          "description": "Canadian identity programme is filed with Minister of Canadian Identity and Culture and Official Languages. Minister of Canadian Identity and Culture and Official Languages is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Official languages complaint file, so Minister of Canadian Identity and Culture and Official Languages sends the applicant back.",
+        "Culture grant slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Canadian identity programme was issued without the stamp Minister of Canadian Identity and Culture and Official Languages requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Canadian Identity and Culture and Official Languages will not open a Official languages complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Culture grant with the Social Insurance Number until Minister of Canadian Identity and Culture and Official Languages marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Official languages complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Official languages complaint",
+              "body": "Minister of Canadian Identity and Culture and Official Languages is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Official languages complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Official languages complaint receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-internal-trade-and-one-canadian-economy",
+      "name": "Minister of Internal Trade and One Canadian Economy",
+      "description": "Minister of Internal Trade and One Canadian Economy is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Internal trade barrier complaint",
+          "description": "Internal trade barrier complaint is filed with Minister of Internal Trade and One Canadian Economy. Minister of Internal Trade and One Canadian Economy is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "Intergovernmental file",
+          "description": "Intergovernmental file is filed with Minister of Internal Trade and One Canadian Economy. Minister of Internal Trade and One Canadian Economy is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        },
+        {
+          "name": "One Canadian Economy query",
+          "description": "One Canadian Economy query is filed with Minister of Internal Trade and One Canadian Economy. Minister of Internal Trade and One Canadian Economy is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them."
+        }
+      ],
+      "commonIssues": [
+        "The Social Insurance Number spelling does not match the Internal trade barrier complaint file, so Minister of Internal Trade and One Canadian Economy sends the applicant back.",
+        "Intergovernmental file slots in Ottawa fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for One Canadian Economy query was issued without the stamp Minister of Internal Trade and One Canadian Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Social Insurance Number. Minister of Internal Trade and One Canadian Economy will not open a Internal trade barrier complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Intergovernmental file with the Social Insurance Number until Minister of Internal Trade and One Canadian Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Internal trade barrier complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Internal trade barrier complaint",
+              "body": "Minister of Internal Trade and One Canadian Economy is a desk in Mark Carney's 30th Canadian Ministry. Provinces run schools and issue health cards; this federal desk does not replace them. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Social Insurance Number to the form",
+              "body": "The name and number on the Social Insurance Number must match the Internal trade barrier complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Internal trade barrier complaint receipt before you leave Ottawa. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
